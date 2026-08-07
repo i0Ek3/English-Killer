@@ -1,0 +1,55 @@
+# 语法点
+
+- different 后接可数名词复数
+- 一句话中如果有 if，空格处选项有 would，可以考虑选
+- 并列成分的词性、结构完全一致：and/or/rather than
+  - probing curiosity and greater attention to detail
+    - `probing` 后接名词
+- `involve` 后接动名词
+  - It involves going beyond the obvious to seek new understanding
+    - 不定式短语，用于说明 going beyond 的目的
+- `the + 形容词` 表名词
+- with + 名词
+- 非限制性定语从句 in which = where
+- be 动词后需要形容词作表语 
+  - stay为系动词，后接形容词作表语 = remain/become
+- comprised = include
+- `key`后接复数名词
+- `subsequent to = after`，意为 “在... 之后”
+- however  =  no matter how
+  - 后可接形容词
+- whereas 专门用于对比两个语义相反的事实，连接两个并列分句
+- whatsoever = at all，**仅用于否定句**表 “任何”（如 `no doubt whatsoever`）
+- `founded` 是动词 **`found`（创立）** 的过去式，**不是** `find`（找到）的过去式（`find`的过去式为`found`，无`-ed`后缀），避免混淆
+  - `discover` 的核心语义是「发现原本就存在、但未被人知晓的事物」
+  - found 用于「创造原本不存在的事物」，如公司、组织、城市
+- lots of + 不可数名词
+- 看到 `by + 名词`，优先考虑被动结构 be + 过去分词
+- `what` 作主语时谓语需用单数形式
+- `be to do` 结构表示 “应当 / 将要达成某事”
+- `of which` 表示 “其中的”，用于所属关系（如 `the house of which the roof is broken`），无法在从句中作主语，会导致句子成分残缺，语法不通
+- in which = where
+- 英语中 because（连词）和 so（连词）不能同时出现在一个句子里，二选一即可
+- 用 because（接句子），用 because of（接名词）
+- neither和either虽然可以做副词修饰句子，但是只能放在句末
+- of 后不能接完整句子
+- impact 作及物动词，不加 on
+- `for example` 是插入语，后面通常接完整句子，且需要用逗号隔开，such as 无需用逗号隔开
+- take pride of place 占有引人注目的地位
+- has xxx to do with，一般要填 nothing/much/a lot/little，不能用 few
+- 固定搭配
+  - well-known for sth
+  - well-versed in + 名词
+  - encourage sb. to do sth.
+  - open to debate （观点 / 问题）仍有争议、尚未定论、有待讨论
+  - `be subject to` 的核心含义是「受… 支配、服从于…、易受… 影响」
+  - `take on new forms `呈现新形态
+  - seal one's fate 决定了某人 / 某物的命运
+  - political society 政治社会 / 公民社会
+  - `reflect one's ideals`（反映某人的理想）
+  - `pursue one's interests`（追求兴趣）
+  - changing tastes 不断变化的大众审美 / 品味
+  - advances in technology 技术进步 / 发展
+  - be classed as = 被归类为
+- 名词可数性
+  - research 表研究为不可数名词，无复数

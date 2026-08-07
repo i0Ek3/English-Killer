@@ -1,0 +1,3 @@
+## WFD 试词
+
+a about after against almost along already also although among an and any are around as at be because been before below between both but by came can could did do does during each every ever except for from gave get got go had has have her here him his how if in into is it its just little make made many me might more much must my near need never no nor not of often on once only onto or our out over past put say said see saw shall she should since so some still such than that the their them there these they this those through throughout till to too until up upon us very was we were what when where which while who why will with within without would you your
