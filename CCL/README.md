@@ -1,4 +1,4 @@
-# CCL-Killer
+# CCL
 
 前置了解，看[萤火虫 CCL 介绍](https://mp.weixin.qq.com/s/00oKHYg4Vi8L_mSvURafkg)。
 

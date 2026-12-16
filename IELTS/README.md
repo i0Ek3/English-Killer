@@ -1,16 +1,8 @@
-# IELTS-Killer
+# IELTS
+
+> 🎉 Stage 2 is live!
 
 Personal preparation record for IELTS.
-
-## Result
-
-### EOR Result:
-
-![](https://github.com/i0Ek3/IELTS-PTE-Killer/blob/main/IELTS-Killer/images/eor.jpg)
-
-### Stage One Score(First time): 😂
-
-![](https://github.com/i0Ek3/IELTS-PTE-Killer/blob/main/IELTS-Killer/images/before.jpg)
 
 ## Structure
 
@@ -42,7 +34,7 @@ Check [here](https://www.chinaielts.org/guide/sample_questions.shtml).
 
 ## References
 
-For more information, see References.md.
+For more information, see [References.md](https://github.com/i0Ek3/English-Killer/blob/main/IELTS/References.md).
 
 
 ## Acknowledge
